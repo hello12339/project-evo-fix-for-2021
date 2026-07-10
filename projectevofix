@@ -35,7 +35,6 @@ local Local = {
 	ItemsUnlocked = Services.Players.LocalPlayer.Items,
 	Message = Services.Players.LocalPlayer.PlayerGui.MainGui.SimpleMessage,
 	CellTime = Services.Players.LocalPlayer.PlayerGui.MainGui.CellTime,
-	Minimap = Services.Players.LocalPlayer.PlayerGui.SidebarGui.Container.ContainerMinimap.Minimap.Container.Players,
 	Mouse = Services.Players.LocalPlayer:GetMouse(),
 	Cam = workspace.CurrentCamera
 }
@@ -76,7 +75,6 @@ local PlaceLocations = {
 local Meta = getrawmetatable(game)
 local Namecall = Meta.__namecall
 
-local Inventory = require(Services.ReplicatedStorage.Game.Inventory)
 local Gun = require(Services.ReplicatedStorage.Game.Item.Gun)
 local ItemSystem = require(Services.ReplicatedStorage.Game.ItemSystem.ItemSystem)
 local Notification = require(Services.ReplicatedStorage.Game.Notification)
@@ -116,8 +114,7 @@ local Grenade = require(Services.ReplicatedStorage.Game.Item.Grenade)
 local ShootBegin = Grenade.ShootBegin
 
 local CharacterUtil = require(Services.ReplicatedStorage.Game.CharacterUtil)
-local Hotbar = require(Services.ReplicatedStorage.Game.Hotbar)
-local Select = Hotbar.Select
+
 
 local JetPack = require(Services.ReplicatedStorage.Game.JetPack.JetPack)
 local IsFlying = JetPack.IsFlying
